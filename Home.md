@@ -12,6 +12,6 @@ nae is designed contain three components, nae-api, nae-image and nae-container.
 * python setup.py install
 
 ### How to run?
-#nae-api
-#nae-image
-#nae-container
+* nae-api
+* nae-image
+* nae-container
