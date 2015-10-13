@@ -22,34 +22,64 @@ nae is designed contain three components, nae-api, nae-image and nae-container.
 * list projects  
   GET  /v1/projects
 * show project   
-  GET  /v1/projects/id
+  GET  /v1/projects/(id)
 * create project   
   POST /v1/projects
 * delete project   
-  DELETE /v1/projects/id
+  DELETE /v1/projects/(id)
 * update project   
-  PUT /v1/projects/id
+  PUT /v1/projects/(id)
 
 #### User
 * list users  
   GET  /v1/users
 * show project   
-  GET  /v1/users/id
+  GET  /v1/users/(id)
 * create project   
   POST /v1/users
 * delete project   
-  DELETE /v1/users/id
+  DELETE /v1/users/(id)
 * update project   
-  PUT /v1/users/id
+  PUT /v1/users/(id)
 
 #### Repositories
 * list repositories  
   GET  /v1/users
 * show repository   
-  GET  /v1/users/id
+  GET  /v1/users/(id)
 * create repository   
   POST /v1/users
 * delete repository   
-  DELETE /v1/users/id
+  DELETE /v1/users/(id)
 * update repository   
-  PUT /v1/users/id
+  PUT /v1/users/(id)
+
+#### Images
+* list images  
+  GET  /v1/images
+* show image   
+  GET  /v1/image/(id)
+* create repository   
+  POST /v1/images
+* delete image   
+  DELETE /v1/images/(id)
+* update image   
+  PUT /v1/images/(id)
+* commit image
+  POST /v1/images/commit
+
+#### Containers
+* list containers  
+  GET  /v1/containers
+* show container   
+  GET  /v1/container/(id)
+* create container   
+  POST /v1/containers
+* delete container   
+  DELETE /v1/containers/(id)
+* update container   
+  PUT /v1/containers/(id)
+* start container   
+  POST /v1/containers/(id)/start
+* stop container   
+  POST /containers/(id)/stop
