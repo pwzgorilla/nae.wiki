@@ -5,7 +5,13 @@ It is used for automatic pull specified code branch from repos and run it. It al
 
 nae is designed contain three components, nae-api, nae-image and nae-container.
 
+### How to install?
 * git clone https://github.com/pwzgorilla/nae.git
 * cd nae 
 * pip install -r requests.txt
 * python setup.py install
+
+### How to run?
+#nae-api
+#nae-image
+#nae-container
