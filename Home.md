@@ -83,3 +83,9 @@ nae is designed contain three components, nae-api, nae-image and nae-container.
   POST /v1/containers/(id)/start
 * stop container   
   POST /containers/(id)/stop
+* reboot container
+  POST /containers/(id)/reboot
+* commit container   
+  POST /containers/(id)/commit
+* refresh container    
+  POST /containers/(id)/refresh
