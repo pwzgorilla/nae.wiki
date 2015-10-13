@@ -30,3 +30,26 @@ nae is designed contain three components, nae-api, nae-image and nae-container.
 * update project   
   PUT /v1/projects/id
 
+#### User
+* list users  
+  GET  /v1/users
+* show project   
+  GET  /v1/users/id
+* create project   
+  POST /v1/users
+* delete project   
+  DELETE /v1/users/id
+* update project   
+  PUT /v1/users/id
+
+#### Repositories
+* list repositories  
+  GET  /v1/users
+* show repository   
+  GET  /v1/users/id
+* create repository   
+  POST /v1/users
+* delete repository   
+  DELETE /v1/users/id
+* update repository   
+  PUT /v1/users/id
