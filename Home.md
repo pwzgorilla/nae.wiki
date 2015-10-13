@@ -54,7 +54,7 @@ nae is designed contain three components, nae-api, nae-image and nae-container.
 * update repository   
   PUT /v1/users/(id)
 
-#### Images
+###### Images
 * list images  
   GET  /v1/images
 * show image   
