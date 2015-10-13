@@ -19,14 +19,14 @@ nae is designed contain three components, nae-api, nae-image and nae-container.
 ### Api
 
 #### Project
-* list projects
+* list projects  
   GET  /v1/projects
-* show project
+* show project   
   GET  /v1/projects/id
-* create project
+* create project   
   POST /v1/projects
-* delete project
+* delete project   
   DELETE /v1/projects/id
-* update project
+* update project   
   PUT /v1/projects/id
 
