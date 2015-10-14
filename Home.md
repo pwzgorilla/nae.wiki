@@ -156,17 +156,17 @@ Api/v1
 ```
 + stop container 
 ```  
-  POST /containers/(id)/stop
+  POST /v1/containers/(id)/stop
 ```
 + reboot container
 ```
-  POST /containers/(id)/reboot
+  POST /v1/containers/(id)/reboot
 ```
 + commit container  
 ``` 
-  POST /containers/(id)/commit
+  POST /v1/containers/(id)/commit
 ```
 + refresh container 
 ```   
-  POST /containers/(id)/refresh
+  POST /v1/containers/(id)/refresh
 ```
