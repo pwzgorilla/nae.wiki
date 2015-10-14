@@ -24,9 +24,9 @@ Api
 
 ###### Project
 .. code-block:: pycon
-* list projects  
-  GET  /v1/projects
-* show project   
+    * list projects  
+      GET  /v1/projects
+    * show project   
   GET  /v1/projects/(id)
 * create project   
   POST /v1/projects
