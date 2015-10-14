@@ -27,6 +27,8 @@ How to fire
 
 How does it work
 ----------------
+nae-api is used for accepting requests from client. nae-image is used for dealing with...
+
 *to be continue...*
 
 How does it designed
