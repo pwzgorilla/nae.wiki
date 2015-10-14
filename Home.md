@@ -4,7 +4,8 @@ Nae is a app engine use docker as its backend. With it you can run your app in f
 
 It is used for automatic pull specified code branch from repos and run it. It also can deploy your apps in a convenient way.
 
-nae is designed contain three components, nae-api, nae-image and nae-container, and also with a scheduler and network manager.Use `eventlet` for its concurrency framework, `paste` and `routes` for its route system and sqlalchemy for its ORM, `rabbitmq` as RPC system and `mysql` as database. Anymore you can knows from its design
+nae is designed contain three components, nae-api, nae-image and nae-container, and also with a scheduler and network manager.
+Use `eventlet` for its concurrency framework, `paste` and `routes` for its route system and sqlalchemy for its ORM, `rabbitmq` as RPC system and `mysql` as database. Anymore you can knows from its design
 section.
 
 How to install
@@ -26,6 +27,10 @@ How to fire
 
 How does it work
 ----------------
+*to be continue...*
+
+How does it designed
+--------------------
 *to be continue...*
 
 Api/v1
