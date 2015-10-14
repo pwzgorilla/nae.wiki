@@ -23,7 +23,7 @@ How does it work
 ----------------
 *to be continue...*
 
-Api V1
+Api/v1
 ----
 
 *Project*
