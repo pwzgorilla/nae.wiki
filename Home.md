@@ -34,7 +34,7 @@ Api
 * update project   
   PUT /v1/projects/(id)
 
-###### User
+*User*
 * list users  
   GET  /v1/users
 * show project   
@@ -46,7 +46,7 @@ Api
 * update project   
   PUT /v1/users/(id)
 
-###### Repositories
+*Repositories*
 * list repositories  
   GET  /v1/users
 * show repository   
@@ -58,7 +58,7 @@ Api
 * update repository   
   PUT /v1/users/(id)
 
-###### Images
+*Images*
 * list images  
   GET  /v1/images
 * show image   
@@ -72,7 +72,7 @@ Api
 * commit image
   POST /v1/images/commit
 
-###### Containers
+*Containers*
 * list containers  
   GET  /v1/containers
 * show container   
