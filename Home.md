@@ -23,12 +23,14 @@ Api
 ----
 
 *Project*
-* list projects    
++ list projects    
 ```   
 GET  /v1/projects
 ```    
-* show project   
++ show project 
+```  
   GET  /v1/projects/(id)
+```
 * create project   
   POST /v1/projects
 * delete project   
