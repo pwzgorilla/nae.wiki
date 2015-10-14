@@ -19,6 +19,10 @@ How to run
 * nae-image
 * nae-container
 
+How does it work
+----------------
+*to be continue...*
+
 Api
 ----
 
