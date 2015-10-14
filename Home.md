@@ -24,9 +24,7 @@ Api
 
 *Project*
 * list projects    
-  GET  /v1/projects
-
-    
+  > GET  /v1/projects    
 * show project   
   GET  /v1/projects/(id)
 * create project   
