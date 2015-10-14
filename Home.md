@@ -25,42 +25,67 @@ Api
 *Project*
 + list projects    
 ```   
-GET  /v1/projects
+  GET  /v1/projects
 ```    
 + show project 
 ```  
   GET  /v1/projects/(id)
 ```
-* create project   
++ create project 
+``` 
   POST /v1/projects
-* delete project   
+```
++ delete project 
+```  
   DELETE /v1/projects/(id)
-* update project   
+```
++ update project 
+```  
   PUT /v1/projects/(id)
+```
 
 *User*
-* list users  
++ list users 
+``` 
   GET  /v1/users
-* show project   
+```
++ show project  
+``` 
   GET  /v1/users/(id)
-* create project   
+```
++ create project  
+``` 
   POST /v1/users
-* delete project   
+```
++ delete project 
+```  
   DELETE /v1/users/(id)
-* update project   
+```
++ update project
+```   
   PUT /v1/users/(id)
-
+```
 *Repositories*
-* list repositories  
+list repositories  
+```
   GET  /v1/users
-* show repository   
+```
+show repository 
+```  
   GET  /v1/users/(id)
-* create repository   
+```
+create repository
+```   
   POST /v1/users
-* delete repository   
+```
+delete repository 
+```  
   DELETE /v1/users/(id)
-* update repository   
+```
+update repository
+```   
   PUT /v1/users/(id)
+```
 
 *Images*
 * list images  
