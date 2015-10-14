@@ -22,7 +22,7 @@ How to run
 Api
 ----
 
-###### Project
+*Project*
 * list projects    
   GET  /v1/projects
 
