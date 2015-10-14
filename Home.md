@@ -13,6 +13,10 @@ How to install
 * pip install -r requests.txt
 * python setup.py install
 
+How to config
+--------------
+*to be continue...*
+
 How to fire
 ----------
 * nae-api
