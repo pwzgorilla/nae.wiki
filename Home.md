@@ -65,24 +65,24 @@ Api
 ```   
   PUT /v1/users/(id)
 ```
-*Repositories*
-list repositories  
+*Repositories* 
++ list repositories  
 ```
   GET  /v1/users
 ```
-show repository 
++ show repository 
 ```  
   GET  /v1/users/(id)
 ```
-create repository
++ create repository
 ```   
   POST /v1/users
 ```
-delete repository 
++ delete repository 
 ```  
   DELETE /v1/users/(id)
 ```
-update repository
++ update repository
 ```   
   PUT /v1/users/(id)
 ```
