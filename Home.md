@@ -88,37 +88,69 @@ update repository
 ```
 
 *Images*
-* list images  
++ list images  
+```
   GET  /v1/images
-* show image   
+```
++ show image   
+```
   GET  /v1/image/(id)
-* create repository   
+```
++ create repository   
+```
   POST /v1/images
-* delete image   
+```
++ delete image  
+``` 
   DELETE /v1/images/(id)
-* update image   
+```
++ update image  
+``` 
   PUT /v1/images/(id)
-* commit image
+```
++ commit image
+```
   POST /v1/images/commit
+```
 
 *Containers*
-* list containers  
++ list containers 
+``` 
   GET  /v1/containers
-* show container   
+```
++ show container  
+``` 
   GET  /v1/container/(id)
-* create container   
+```
++ create container   
+```
   POST /v1/containers
-* delete container   
+```
++ delete container 
+```  
   DELETE /v1/containers/(id)
-* update container   
+```
++ update container
+```   
   PUT /v1/containers/(id)
-* start container   
+```
++ start container 
+```  
   POST /v1/containers/(id)/start
-* stop container   
+```
++ stop container 
+```  
   POST /containers/(id)/stop
-* reboot container
+```
++ reboot container
+```
   POST /containers/(id)/reboot
-* commit container   
+```
++ commit container  
+``` 
   POST /containers/(id)/commit
-* refresh container    
+```
++ refresh container 
+```   
   POST /containers/(id)/refresh
+```
