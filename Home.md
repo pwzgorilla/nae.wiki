@@ -23,6 +23,7 @@ Api
 ----
 
 ###### Project
+.. code-block:: pycon
 * list projects  
   GET  /v1/projects
 * show project   
