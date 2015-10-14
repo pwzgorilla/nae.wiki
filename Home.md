@@ -13,7 +13,7 @@ How to install
 * pip install -r requests.txt
 * python setup.py install
 
-How to run
+How to fire
 ----------
 * nae-api
 * nae-image
